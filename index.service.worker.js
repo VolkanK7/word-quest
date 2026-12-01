@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796126591|3892053';
+const CACHE_VERSION = '1796130291|22560691';
 /** @type {string} */
 const CACHE_PREFIX = 'Word Quest-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
